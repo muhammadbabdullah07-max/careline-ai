@@ -25,3 +25,4 @@ Jest + React Testing Library.
 | Story | Component | Tests |
 |---|---|---|
 | US-02 Login | `src/components/LoginForm.jsx` | `src/__tests__/LoginForm.test.jsx` |
+| US-03 Clinic profile | `src/components/ClinicProfile.jsx` | `src/__tests__/ClinicProfile.test.jsx` |

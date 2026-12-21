@@ -28,3 +28,13 @@ body { margin: 0; }
 .dashboard header { display: flex; gap: 12px; align-items: center; padding: 16px 24px; background: #fff; }
 .dashboard header button { margin-left: auto; }
 .dashboard > p { padding: 0 24px; }
+
+.content { padding: 0 24px 40px; max-width: 860px; }
+.clinic-profile fieldset { border: 1px solid #e2e8f0; border-radius: 8px; margin: 12px 0; padding: 12px 16px; background: #fff; }
+.clinic-profile fieldset label { display: inline-block; margin: 4px 16px 4px 0; }
+.clinic-profile .week td { padding: 2px 12px 2px 0; }
+.clinic-profile .hint { color: #6b7280; }
+.clinic-profile .success { color: #15803d; }
+.clinic-profile .doctors li { margin: 6px 0; }
+.clinic-profile .doctors button { margin-left: 8px; }
+.clinic-profile button[type="submit"] { padding: 9px 16px; border: 0; border-radius: 8px; background: #0f766e; color: #fff; cursor: pointer; }

@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import LoginForm from "./components/LoginForm";
+import ClinicProfile from "./components/ClinicProfile";
 import { getCurrentUser, login, logout } from "./api/auth";
 import { getToken } from "./api/client";
 
@@ -49,6 +50,11 @@ export default function App() {
         </button>
       </header>
       <p>Signed in as {user.full_name || user.email}.</p>
+      {user.clinic_id && (
+        <div className="content">
+          <ClinicProfile canEdit={user.role === "clinic_admin"} />
+        </div>
+      )}
     </main>
   );
 }
